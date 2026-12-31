@@ -1,6 +1,10 @@
 # Driver Fatigue Detection using Computer Vision
  
 Real-time drowsiness detection from a webcam. MediaPipe FaceMesh finds facial landmarks, three interpretable features are computed from them, and a classical ML model classifies each frame as **alert** or **drowsy**.
+
+## Live demo
+
+[Open the deployed app](https://driver-fatigue-detection-using-computer.onrender.com/)
  
 ## How it works
  
